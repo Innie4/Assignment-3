@@ -3,10 +3,261 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment-3</title>
+    <title>TechHub - Premium Tech Products Store</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    
+    <!-- HEADER: Semantic element demonstrating proper structure -->
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">TechHub Store</h1>
+            <!-- NAV: Semantic navigation element -->
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- Shopping Cart Icon -->
+            <div class="cart-icon">
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION: Using semantic structure -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to TechHub</h2>
+                <p>Discover amazing tech products at unbeatable prices</p>
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION: Using semantic section with articles -->
+        <section id="products" class="products-section">
+            <h2>Featured Products</h2>
+            
+            <!-- FILTER FORM: Demonstrates form elements and accessibility -->
+            <form class="filter-form" aria-label="Product filter options">
+                <div class="form-group">
+                    <label for="price-filter">Max Price ($):</label>
+                    <input type="number" id="price-filter" name="price" min="0" max="2000" placeholder="Enter max price">
+                </div>
+                <div class="form-group">
+                    <label for="category-filter">Category:</label>
+                    <select id="category-filter" name="category">
+                        <option value="">All Categories</option>
+                        <option value="laptops">Laptops</option>
+                        <option value="phones">Phones</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-secondary">Filter</button>
+            </form>
+
+            <!-- PRODUCT GRID: Using Flexbox layout for responsive design -->
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=Laptop+Pro" 
+                             alt="High-performance Laptop Pro with 16GB RAM and 512GB SSD">
+                    </div>
+                    <div class="product-info">
+                        <h3>Laptop Pro X1</h3>
+                        <p class="description">High-performance laptop with Intel i7, 16GB RAM, 512GB SSD</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(245 reviews)</span>
+                        </div>
+                        <p class="price">$1,299.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add Laptop Pro X1 to cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=Smartphone" 
+                             alt="Latest Smartphone 5G with 6.8 inch AMOLED display and 256GB storage">
+                    </div>
+                    <div class="product-info">
+                        <h3>SmartPhone 5G Ultra</h3>
+                        <p class="description">Latest 5G smartphone with 6.8" AMOLED display, 256GB storage</p>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="review-count">(512 reviews)</span>
+                        </div>
+                        <p class="price">$899.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add SmartPhone 5G Ultra to cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=Wireless+Earbuds" 
+                             alt="Premium Wireless Earbuds with noise cancellation and 30-hour battery">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Earbuds Pro</h3>
+                        <p class="description">Premium earbuds with active noise cancellation, 30-hour battery</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(789 reviews)</span>
+                        </div>
+                        <p class="price">$299.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add Wireless Earbuds Pro to cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=4K+Camera" 
+                             alt="Professional 4K Camera with 60fps recording and advanced stabilization">
+                    </div>
+                    <div class="product-info">
+                        <h3>4K Digital Camera Pro</h3>
+                        <p class="description">Professional 4K camera, 60fps recording, advanced stabilization</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(156 reviews)</span>
+                        </div>
+                        <p class="price">$1,799.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add 4K Digital Camera Pro to cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=Wireless+Charger" 
+                             alt="Universal Wireless Charger supporting multiple device types">
+                    </div>
+                    <div class="product-info">
+                        <h3>Universal Wireless Charger</h3>
+                        <p class="description">Compatible with all major devices, 15W fast charging</p>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="review-count">(421 reviews)</span>
+                        </div>
+                        <p class="price">$49.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add Universal Wireless Charger to cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/250x250?text=USB+Hub" 
+                             alt="7-port USB Hub with expanded connectivity options">
+                    </div>
+                    <div class="product-info">
+                        <h3>USB-C Hub 7-Port</h3>
+                        <p class="description">7-port hub, HDMI output, SD card reader, USB 3.0 ports</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(334 reviews)</span>
+                        </div>
+                        <p class="price">$79.99</p>
+                        <button class="btn btn-add-cart" aria-label="Add USB-C Hub 7-Port to cart">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION: Semantic section with lists -->
+        <section id="about" class="about-section">
+            <h2>Why Choose TechHub?</h2>
+            <div class="about-content">
+                <article class="about-card">
+                    <h3>Fast Shipping</h3>
+                    <p>Get your products within 2-3 business days</p>
+                </article>
+                <article class="about-card">
+                    <h3>Secure Payment</h3>
+                    <p>100% encrypted and secure transactions</p>
+                </article>
+                <article class="about-card">
+                    <h3>30-Day Return Policy</h3>
+                    <p>Easy returns and full refunds within 30 days</p>
+                </article>
+                <article class="about-card">
+                    <h3>Expert Support</h3>
+                    <p>24/7 customer support to help you</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION: Demonstrates form with accessibility -->
+        <section id="contact" class="contact-section">
+            <h2>Get in Touch</h2>
+            <form class="contact-form" aria-label="Contact form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required aria-required="true" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required aria-required="true" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Enter your message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER: Semantic footer element -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#company">Our Company</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                    <li><a href="#press">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#help">Help Center</a></li>
+                    <li><a href="#shipping">Shipping Info</a></li>
+                    <li><a href="#returns">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#cookies">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <ul>
+                    <li><a href="#facebook">Facebook</a></li>
+                    <li><a href="#twitter">Twitter</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechHub Store. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
